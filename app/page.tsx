@@ -1,0 +1,7 @@
+import Link from 'next/link';
+import { ArrowUpRight, ArrowRight } from 'lucide-react';
+import { COPY, PROFILE } from '@/constants/portfolio';
+import { CTA } from '@/components/portfolio/Layout';
+import { ProjectCard } from '@/components/portfolio/ProjectCard';
+import { SystemDiagram } from '@/components/portfolio/SystemDiagram';
+export default function Home() { const c = COPY.home; return <><section className="home-hero"><div className="hero-meta"><span className="eyebrow">{c.eyebrow}</span><span className="folio-label">{c.folioLabel}</span></div><h1>{c.line1}<br/><span>{c.line2}</span></h1><div className="hero-bottom"><p>{c.description}</p><Link className="button" href="/projects">{COPY.viewWork}<ArrowUpRight size={19}/></Link></div><div className="hero-signoff"><span>{PROFILE.role}</span><span>{PROFILE.specialty}</span><span className="scroll-mark">↓</span></div></section><section className="section"><div className="section-heading"><div><p className="eyebrow">{c.selectedLabel}</p><h2>{c.selected}</h2></div><Link href="/projects" className="text-link">{COPY.allWork}<ArrowRight size={18}/></Link></div><ProjectCard/></section><section className="approach section"><div><p className="eyebrow">{c.approachLabel}</p><h2>{c.approachTitle}</h2><p className="body-large">{c.approachBody}</p><Link href="/case-studies" className="text-link">{c.approachLink}<ArrowUpRight size={18}/></Link></div><SystemDiagram/></section><CTA/></>; }
