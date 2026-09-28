@@ -24,6 +24,8 @@ User-authored career progression is authoritative for the portfolio:
 
 Project case-study CTAs route to `/integrations/[slug]`, where only that project's tools are rendered and the heading follows “{Project} Tools & Integrations”. The general `/integrations` page keeps the complete cross-project view and uses four columns on large screens, reducing to three, two, and one as the viewport narrows.
 
+The `/intelligence` page is the interview-focused skills profile. Its ratings and experience statements come directly from the user and are presented as self-assessments, not external certifications. Navigation places “My Intelligence” before “About me”.
+
 ## Verification and maintenance
 
 TypeScript checked with `npx tsc --noEmit --incremental false`. The local `/projects` request returned HTTP 200. Build/publication use the existing Sites workflow and static `dist/client` output. Read this index and verify source freshness before changing project claims. Keep factual product capabilities distinct from personal contributions.

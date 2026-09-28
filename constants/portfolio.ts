@@ -12,7 +12,7 @@ export const HOBBIES = [
   { id: '03', title: '[Hobby or interest]', description: '[Something you enjoy outside your professional work.]' },
 ];
 export const NAVIGATION = [
-  { label: 'About me', href: '/about' }, { label: 'Projects & Case Studies', href: '/projects' },
+  { label: 'My Intelligence', href: '/intelligence' }, { label: 'About me', href: '/about' }, { label: 'Projects & Case Studies', href: '/projects' },
   { label: 'Certificates & Achievements', href: '/achievements' },
 ];
 export const CATEGORIES = ['All work', 'Full-stack', 'Website'];

@@ -143,3 +143,71 @@ html.dark { --frame-bg: #222222; }
   .project-meta { grid-template-columns: 1fr; }
   .tools-library > .integration-grid { grid-template-columns: 1fr; }
 }
+
+/* My Intelligence: interviewer-focused skills and experience profile. */
+.intelligence-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: 70px; align-items: end; padding: 72px 0 64px; }
+.intelligence-hero h1 { margin: 18px 0 24px; }
+.intelligence-hero .body-large { max-width: 700px; }
+.experience-summary { border-left: 1px solid var(--line); padding: 12px 0 12px 38px; }
+.experience-number { display: block; font-size: clamp(5rem, 10vw, 8.5rem); line-height: .82; letter-spacing: -.09em; font-weight: 600; }
+.experience-summary .eyebrow { margin: 28px 0 12px; }
+.experience-summary > p:last-child { color: var(--muted); line-height: 1.75; }
+.experience-story, .technical-skills, .ai-capability, .professional-capabilities { border-top: 1px solid var(--line); padding: 62px 0; }
+.intelligence-heading { max-width: 760px; margin-bottom: 34px; }
+.intelligence-heading h2 { margin: 14px 0; }
+.intelligence-heading > p:last-child { color: var(--muted); line-height: 1.75; }
+.experience-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.experience-steps article { padding: 30px 30px 8px 0; border-right: 1px solid var(--line); min-height: 245px; }
+.experience-steps article + article { padding-left: 30px; }
+.experience-steps article:last-child { border-right: 0; }
+.experience-steps article > span { font-family: monospace; color: var(--muted); font-size: .8rem; }
+.experience-steps h3 { margin: 28px 0 6px; font-size: 1.55rem; }
+.experience-steps strong { display: block; font-size: .92rem; margin-bottom: 18px; }
+.experience-steps p { color: var(--muted); line-height: 1.75; }
+.skill-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; }
+.skill-group { border: 1px solid var(--line); padding: 30px; background: var(--panel); }
+.skill-group-title { display: flex; align-items: center; gap: 12px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.skill-group-title h3 { font-size: 1.35rem; }
+.skill-meter { padding: 22px 0 4px; }
+.skill-meter-copy { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.skill-meter-copy h3 { font-size: 1rem; letter-spacing: -.015em; }
+.skill-meter-copy p { color: var(--muted); font-size: .85rem; margin-top: 4px; }
+.skill-meter-copy strong { font-family: monospace; font-size: .84rem; white-space: nowrap; }
+.skill-track { height: 5px; background: var(--surface); margin-top: 14px; overflow: hidden; }
+.skill-track span { display: block; height: 100%; background: var(--ink); }
+.ai-capability { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; align-items: start; }
+.ai-capability > div:first-child h2 { margin: 16px 0 20px; }
+.ai-capability > div:first-child > p:last-child { color: var(--muted); line-height: 1.8; }
+.ai-scorecards { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.ai-scorecards article { position: relative; border: 1px solid var(--line); padding: 28px; min-height: 285px; }
+.ai-scorecards article > svg { color: var(--muted); }
+.ai-scorecards article > span { position: absolute; top: 26px; right: 26px; font-family: monospace; }
+.ai-scorecards h3 { font-size: 1.35rem; margin: 36px 0 14px; }
+.ai-scorecards p { color: var(--muted); line-height: 1.7; }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+.skill-tags span { border: 1px solid var(--line); padding: 6px 9px; font-size: .76rem; }
+.capability-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 55px; }
+.capability-grid .skill-meter { border-top: 1px solid var(--line); padding: 22px 0; }
+.learning-now { position: relative; display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 24px; margin: 12px 0 70px; padding: 38px; background: var(--ink); color: var(--paper); overflow: hidden; }
+.learning-icon { width: 54px; height: 54px; display: grid; place-items: center; border: 1px solid currentColor; }
+.learning-now h2 { margin: 10px 0 12px; }
+.learning-now p:not(.eyebrow) { max-width: 670px; opacity: .72; }
+.learning-topics { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.learning-topics span { display: inline-flex; align-items: center; gap: 9px; border: 1px solid currentColor; padding: 10px 14px; font-size: .9rem; }
+.learning-watermark { position: absolute; width: 190px; height: 190px; right: 30px; bottom: -55px; opacity: .06; }
+@media(max-width:900px) {
+  .intelligence-hero { grid-template-columns: 1fr; gap: 36px; }
+  .experience-summary { border-left: 0; border-top: 1px solid var(--line); padding: 30px 0 0; }
+  .experience-number { font-size: 6rem; }
+  .skill-columns, .ai-capability { grid-template-columns: 1fr; }
+  .ai-capability { gap: 34px; }
+}
+@media(max-width:640px) {
+  .intelligence-hero { padding: 44px 0; }
+  .experience-story, .technical-skills, .ai-capability, .professional-capabilities { padding: 44px 0; }
+  .experience-steps, .ai-scorecards, .capability-grid { grid-template-columns: 1fr; }
+  .experience-steps article, .experience-steps article + article { min-height: auto; padding: 28px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+  .skill-group { padding: 23px; }
+  .learning-now { grid-template-columns: 1fr; padding: 28px 24px; }
+  .learning-watermark { width: 130px; height: 130px; }
+}
