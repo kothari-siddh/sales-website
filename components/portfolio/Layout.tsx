@@ -21,4 +21,9 @@ export function Footer() {
     <div className="footer-bottom"><span>© {new Date().getFullYear()} {PROFILE.name}</span><Link href="/integrations">Tools &amp; Integrations</Link><a href="#top">{COPY.footer.back} ↑</a></div>
   </footer>;
 }
-export function CTA() { return <section className="tools-page-link"><div><h2>Tools &amp; Integrations</h2><p>The third-party services I’ve worked with.</p></div><Link href="/integrations" className="text-link">Explore tools &amp; integrations <ArrowUpRight size={18}/></Link></section>; }
+export function CTA({ projectTitle, projectSlug }: { projectTitle?: string; projectSlug?: string }) {
+  const projectSpecific = Boolean(projectTitle && projectSlug);
+  const title = projectSpecific ? `${projectTitle} Tools & Integrations` : 'Tools & Integrations';
+  const href = projectSpecific ? `/integrations/${projectSlug}` : '/integrations';
+  return <section className="tools-page-link"><div><h2>{title}</h2><p>{projectSpecific ? `The services and external systems used on ${projectTitle}.` : 'The third-party services I’ve worked with.'}</p></div><Link href={href} className="text-link">Explore {projectSpecific ? `${projectTitle} tools` : 'tools & integrations'} <ArrowUpRight size={18}/></Link></section>;
+}

@@ -22,6 +22,8 @@ User-authored career progression is authoritative for the portfolio:
 
 `constants/portfolio.ts` now keeps technology stacks and database/data technologies on every project. `PROJECT_INTEGRATIONS` records evidence-backed external services by project, and `INTEGRATIONS` is derived from it so the general list always contains every unique project integration. The homepage intentionally features WBCA, DRVN, and StreamHub; the full collection remains on `/projects`.
 
+Project case-study CTAs route to `/integrations/[slug]`, where only that project's tools are rendered and the heading follows “{Project} Tools & Integrations”. The general `/integrations` page keeps the complete cross-project view and uses four columns on large screens, reducing to three, two, and one as the viewport narrows.
+
 ## Verification and maintenance
 
 TypeScript checked with `npx tsc --noEmit --incremental false`. The local `/projects` request returned HTTP 200. Build/publication use the existing Sites workflow and static `dist/client` output. Read this index and verify source freshness before changing project claims. Keep factual product capabilities distinct from personal contributions.
