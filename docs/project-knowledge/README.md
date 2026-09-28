@@ -10,6 +10,18 @@ Product and architecture copy summarizes the saved `docs/project-knowledge/produ
 
 Scope: portfolio content adaptation, not a new full repository audit. Existing project analysis notes were reviewed; production functionality and historical ownership of specific features were not independently verified. No client records or credentials are included in portfolio copy.
 
+## Role and integration update — 2026-09-28
+
+User-authored career progression is authoritative for the portfolio:
+
+- WBCA: Backend Developer → Full-stack Developer → client communication and requirement gathering → Manager → Consultant.
+- DRVN: Full-stack Developer → client communication and requirement gathering → Manager.
+- StreamHub: Backend Developer → Full-stack Developer → client communication and requirement gathering → Manager.
+- WLCW: Full-stack Developer → Manager.
+- Juan de Fuca: Website Developer.
+
+`constants/portfolio.ts` now keeps technology stacks and database/data technologies on every project. `PROJECT_INTEGRATIONS` records evidence-backed external services by project, and `INTEGRATIONS` is derived from it so the general list always contains every unique project integration. The homepage intentionally features WBCA, DRVN, and StreamHub; the full collection remains on `/projects`.
+
 ## Verification and maintenance
 
 TypeScript checked with `npx tsc --noEmit --incremental false`. The local `/projects` request returned HTTP 200. Build/publication use the existing Sites workflow and static `dist/client` output. Read this index and verify source freshness before changing project claims. Keep factual product capabilities distinct from personal contributions.

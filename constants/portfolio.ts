@@ -15,170 +15,95 @@ export const NAVIGATION = [
   { label: 'About me', href: '/about' }, { label: 'Projects & Case Studies', href: '/projects' },
   { label: 'Certificates & Achievements', href: '/achievements' },
 ];
-export const CATEGORIES = ['All work', 'Full-stack'];
+export const CATEGORIES = ['All work', 'Full-stack', 'Website'];
 export const PROJECTS = [
   {
-    "slug": "wbca",
-    "title": "WBCA",
-    "summary": "A membership and event registration platform for Western BCA, connecting players, association staff, and tournament administration.",
-    "role": "Full-stack Developer → Manager → Consultant",
-    "technologies": [
-      "React",
-      "Redux",
-      "NestJS",
-      "TypeScript",
-      "MySQL",
-      "TypeORM",
-      "Stripe",
-      "Socket.IO"
-    ],
+    slug: 'wbca', title: 'WBCA', number: '01', category: 'Full-stack', status: 'PROJECT CASE STUDY',
+    summary: 'A membership and event registration platform for Western BCA, connecting players, association staff, and tournament administration.',
+    role: 'Backend Developer → Full-stack Developer → Manager → Consultant',
+    technologies: ['React', 'JavaScript', 'Redux', 'Vite', 'Material UI', 'NestJS', 'TypeScript', 'Express', 'TypeORM'],
+    databases: ['MySQL'],
     "overview": "Western BCA brings membership records, player eligibility, event registration, payments, and elections into a shared portal. Members can manage their profiles and registrations while staff administer events, entries, roles, and reports.",
     "challenge": "Registration connects several moving parts: player qualification, roster rules, division capacity, pricing windows, and payment confirmation. The application has to carry those details between the member experience and administrative workflows.",
     "contribution": "I started on WBCA as a full-stack developer, later became the manager, and now contribute in a consulting role. My involvement has evolved from development to management and ongoing consultancy.",
     "decisions": "A React portal connects to a NestJS API, with MySQL and TypeORM holding membership and registration data. The API owns eligibility and registration validation, while Stripe webhooks record successful payments and create registration entries.",
     "outcome": "The implemented platform includes membership approval, event and division setup, roster verification, cart and checkout flows, entry management, and election administration.",
-    "journey": [
-      {
-        "phase": "01",
-        "title": "Full-stack development",
-        "detail": "My initial role on the project was full-stack developer."
-      },
-      {
-        "phase": "02",
-        "title": "Management",
-        "detail": "My responsibilities later expanded into the manager role."
-      },
-      {
-        "phase": "03",
-        "title": "Consulting",
-        "detail": "I now carry out consulting work for WBCA."
-      }
+    journey: [
+      { phase: '01', title: 'Backend Developer', detail: 'I began by building and supporting backend services and business workflows.' },
+      { phase: '02', title: 'Full-stack Developer', detail: 'My work expanded across the member portal and its supporting API.' },
+      { phase: '03', title: 'Client communication & requirements', detail: 'I worked directly with the client to understand needs and turn them into clear development requirements.' },
+      { phase: '04', title: 'Manager', detail: 'I moved into a management role, coordinating delivery, priorities, and the development team.' },
+      { phase: '05', title: 'Consultant', detail: 'I now consult with the client and guide ongoing development work.' },
     ],
-    "number": "01",
-    "category": "Full-stack",
-    "status": "PROJECT CASE STUDY",
-    "period": "",
-    "team": "",
-    "notice": "",
-    "visualPlaceholder": "React · Redux · NestJS · TypeScript",
-    "lessons": ""
+    period: '', team: '', notice: '', visualPlaceholder: 'React · NestJS · TypeScript · MySQL', lessons: '',
   },
   {
-    "slug": "drvn",
-    "title": "DRVN",
-    "summary": "An employee operations platform for driving-school tracking, scheduling, verification, and financial reconciliation.",
-    "technologies": [
-      "React",
-      "Material UI",
-      "NestJS",
-      "TypeScript",
-      "MySQL",
-      "TypeORM",
-      "Socket.IO"
-    ],
+    slug: 'drvn', title: 'DRVN', number: '02', category: 'Full-stack', status: 'PROJECT CASE STUDY',
+    summary: 'An employee operations platform for driving-school tracking, scheduling, verification, and financial reconciliation.',
+    role: 'Full-stack Developer → Manager',
+    technologies: ['React', 'JavaScript', 'Vite', 'React Router', 'Material UI', 'Axios', 'NestJS', 'TypeScript', 'Express', 'TypeORM'],
+    databases: ['MySQL'],
     "overview": "DRVN provides staff with an operational workspace for customer tracking, driving-school products and classes, instructor schedules, cash records, and reconciliation.",
     "challenge": "Front-desk records, instructional scheduling, and bookkeeping rely on connected information. Staff also need different permissions for viewing annual records, handling sensitive fields, and making changes.",
     "decisions": "The React employee panel uses a NestJS API backed by MySQL. Tracking records connect to products, verification, and drive schedules. Permission checks are enforced in the API, and Pacific time anchors business-day reporting.",
     "outcome": "Implemented workflows include daily and annual tracking, website-entry promotion, spreadsheet import and export, drive scheduling, verification, petty cash, and financial reconciliation.",
-    "number": "02",
-    "category": "Full-stack",
-    "status": "PROJECT CASE STUDY",
-    "period": "",
-    "team": "",
-    "notice": "",
-    "visualPlaceholder": "React · Material UI · NestJS · TypeScript",
-    "lessons": "",
-    "role": "Full-stack Developer",
-    "contribution": "My role on DRVN was full-stack developer.",
-    "journey": []
+    contribution: 'I worked across the employee-facing application and backend services, gathered requirements through direct client communication, and later managed delivery.',
+    journey: [
+      { phase: '01', title: 'Full-stack Developer', detail: 'I developed features across the React employee panel and NestJS backend.' },
+      { phase: '02', title: 'Client communication & requirements', detail: 'I gathered operational requirements directly from the client and translated them into development work.' },
+      { phase: '03', title: 'Manager', detail: 'I later coordinated the project, its priorities, and delivery.' },
+    ],
+    period: '', team: '', notice: '', visualPlaceholder: 'React · Material UI · NestJS · MySQL', lessons: '',
   },
   {
-    "slug": "streamhub",
-    "title": "StreamHub",
-    "summary": "A streaming discovery platform with embedded viewers, branded client pages, and tools for managing channels and content.",
-    "technologies": [
-      "React",
-      "TypeScript",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "Elasticsearch",
-      "YouTube Data API",
-      "AWS Cognito",
-      "Socket.IO"
-    ],
+    slug: 'streamhub', title: 'StreamHub', number: '03', category: 'Full-stack', status: 'PROJECT CASE STUDY',
+    summary: 'A streaming discovery platform with embedded viewers, branded client pages, and tools for managing channels and content.',
+    role: 'Backend Developer → Full-stack Developer → Manager',
+    technologies: ['React', 'JavaScript', 'TypeScript', 'Vite', 'Node.js', 'Express', 'NestJS', 'Socket.IO'],
+    databases: ['MongoDB', 'Elasticsearch'],
     "overview": "StreamHub brings live, upcoming, and recorded YouTube streams into embeddable pages. Viewers can browse content by venue, event, date, and other filters, while clients manage profiles, sponsors, and useful links.",
     "challenge": "The platform connects video discovery with configurable presentation across host websites. Viewer access, administrative controls, and client profile management each need their own application flows.",
     "decisions": "Separate React viewer, admin, and client applications connect to the main Express API. MongoDB stores domain records, Elasticsearch supports video search, YouTube provides stream metadata, and Cognito supports client authentication.",
     "outcome": "The implemented system includes stream search and filtering, configurable embedded pages, channel integration, sponsor content, client profile management, and updates over Socket.IO.",
-    "number": "03",
-    "category": "Full-stack",
-    "status": "PROJECT CASE STUDY",
-    "period": "",
-    "team": "",
-    "notice": "",
-    "visualPlaceholder": "React · TypeScript · Node.js · Express",
-    "lessons": "",
-    "role": "Full-stack Developer",
-    "contribution": "My role on StreamHub was full-stack developer.",
-    "journey": []
+    contribution: 'I worked first on backend services, expanded into full-stack delivery across the viewer, admin, and client applications, communicated with the client to gather requirements, and later managed the project.',
+    journey: [
+      { phase: '01', title: 'Backend Developer', detail: 'I began with the APIs, video workflows, integrations, and data services behind StreamHub.' },
+      { phase: '02', title: 'Full-stack Developer', detail: 'My work expanded across the viewer, admin panel, client panel, and supporting services.' },
+      { phase: '03', title: 'Client communication & requirements', detail: 'I worked with the client to clarify product needs and plan implementation.' },
+      { phase: '04', title: 'Manager', detail: 'I later managed project priorities, coordination, and delivery.' },
+    ],
+    period: '', team: '', notice: '', visualPlaceholder: 'React · Node.js · MongoDB · Elasticsearch', lessons: '',
   },
   {
-    "slug": "wlcw",
-    "title": "WLCW",
-    "summary": "A tournament operations application covering player registration, payments, bracket formation, and match scoring.",
-    "technologies": [
-      "React",
-      "TypeScript",
-      "Redux Toolkit",
-      "NestJS",
-      "MongoDB",
-      "Mongoose",
-      "Stripe"
-    ],
+    slug: 'wlcw', title: 'WLCW', number: '04', category: 'Full-stack', status: 'PROJECT CASE STUDY',
+    summary: 'A tournament operations application covering player registration, payments, bracket formation, and match scoring.',
+    role: 'Full-stack Developer → Manager',
+    technologies: ['React', 'TypeScript', 'Vite', 'Redux Toolkit', 'Material UI', 'React Router', 'NestJS', 'Mongoose'],
+    databases: ['MongoDB'],
     "overview": "WLCW supports tournament directors managing events, players, registrations, and brackets. Public registration and score-sheet pages connect participants to the tournament workflow.",
     "challenge": "Tournament operations link registration and payment status with participant selection, bracket formation, and match progression. Director workflows and public player-facing pages need to work together.",
     "decisions": "The React application uses Redux Toolkit and API services to connect to a NestJS backend. MongoDB stores tournament data; Stripe webhook handling records payments. Bracket and match services own team formation and score validation.",
     "outcome": "Implemented capabilities include event and tournament management, player registration, payment links, player import, bracket formation, match results, and score sheets.",
-    "number": "04",
-    "category": "Full-stack",
-    "status": "PROJECT CASE STUDY",
-    "period": "",
-    "team": "",
-    "notice": "",
-    "visualPlaceholder": "React · TypeScript · Redux Toolkit · NestJS",
-    "lessons": "",
-    "role": "Full-stack Developer",
-    "contribution": "My role on WLCW was full-stack developer.",
-    "journey": []
+    contribution: 'I worked as a full-stack developer across the tournament management application and later moved into a management role.',
+    journey: [
+      { phase: '01', title: 'Full-stack Developer', detail: 'I developed tournament, registration, bracket, payment, and scoring workflows across the web app and API.' },
+      { phase: '02', title: 'Manager', detail: 'I later managed priorities, coordination, and development delivery.' },
+    ],
+    period: '', team: '', notice: '', visualPlaceholder: 'React · TypeScript · NestJS · MongoDB', lessons: '',
   },
   {
-    "slug": "juan-de-fuca",
-    "title": "Juan de Fuca",
-    "summary": "A tournament website for the Cup and Invitational, bringing event information, team rosters, schedules, and scores together.",
-    "technologies": [
-      "React",
-      "Vite",
-      "React Router",
-      "Bootstrap",
-      "Google Sheets",
-      "Mailchimp"
-    ],
+    slug: 'juan-de-fuca', title: 'Juan de Fuca', number: '05', category: 'Website', status: 'PROJECT CASE STUDY',
+    summary: 'A tournament website for the Cup and Invitational, bringing event information, team rosters, schedules, and scores together.',
+    role: 'Website Developer',
+    technologies: ['React', 'JavaScript', 'Vite', 'React Router', 'Bootstrap', 'Swiper', 'GLightbox'],
+    databases: ['No first-party database', 'Google Sheets for score data'],
     "overview": "The Juan de Fuca website presents cross-border pool events between Victoria and Port Angeles. Visitors can explore tournament details, teams, schedules, champions, media, and event-specific links.",
     "challenge": "Two events share a common website structure while retaining their own themes, content, schedules, and feature availability. Score information comes from an external spreadsheet.",
     "decisions": "A shared React event page is driven by event configuration and content modules. Google Sheets supplies scoreboard data, while external services handle newsletter subscriptions, streaming, and merchandise. This repository contains the website frontend, with no custom backend.",
     "outcome": "The site implements Cup and Invitational pages, event-specific themes, rosters, schedules and score displays, champions, and external newsletter and livestream connections.",
-    "number": "05",
-    "category": "Full-stack",
-    "status": "PROJECT CASE STUDY",
-    "period": "",
-    "team": "",
-    "notice": "",
-    "visualPlaceholder": "React · Vite · React Router · Bootstrap",
-    "lessons": "",
-    "role": "Full-stack Developer",
-    "contribution": "My role on Juan de Fuca was full-stack developer.",
-    "journey": []
+    contribution: 'I worked as the website developer, building and maintaining the event experience and its live score presentation.',
+    journey: [{ phase: '01', title: 'Website Developer', detail: 'I developed the shared event website, its themed event pages, and external data connections.' }],
+    period: '', team: '', notice: '', visualPlaceholder: 'React · Vite · Google Sheets · Mailchimp', lessons: '',
   }
 ];
 export const SERVICES = [
@@ -201,4 +126,38 @@ export const COPY = {
   metadata: { title: 'Siddh Kothari — Systems Engineer & Project Coordinator', description: 'Systems engineering, project coordination, and system consultancy by Siddh Kothari. Explore projects and case studies.' },
 };
 
-export const INTEGRATIONS = [{ name: 'Stripe', category: 'Payments', monogram: 'S' }, { name: 'Tailscale', category: 'Networking', monogram: 'T' }];
+export const PROJECT_INTEGRATIONS = [
+  { project: 'WBCA', slug: 'wbca', tools: [
+    { name: 'Stripe', category: 'Payments and webhooks' }, { name: 'AWS CloudWatch Logs', category: 'Observability' },
+    { name: 'Amazon S3', category: 'File storage and exports' }, { name: 'SMTP email', category: 'Transactional email delivery' },
+    { name: 'CSI', category: 'League and qualification data' }, { name: 'FargoRate', category: 'Player ratings' },
+    { name: 'Socket.IO', category: 'Real-time updates' }, { name: 'Power BI', category: 'Reporting and analytics' },
+  ] },
+  { project: 'DRVN', slug: 'drvn', tools: [
+    { name: 'AWS CloudWatch Logs', category: 'Observability' }, { name: 'Amazon S3', category: 'Imports, exports, and profile storage' },
+    { name: 'Socket.IO', category: 'Real-time staff updates' }, { name: 'Power BI', category: 'Operational reporting' },
+    { name: 'HMAC webhooks', category: 'Signed website and email ingestion' },
+  ] },
+  { project: 'StreamHub', slug: 'streamhub', tools: [
+    { name: 'YouTube Data API v3', category: 'Live and recorded video data' }, { name: 'YouTube WebSub', category: 'PubSubHubbub video notifications' },
+    { name: 'AWS CloudWatch Logs', category: 'Observability' }, { name: 'Amazon SES', category: 'Email delivery' },
+    { name: 'Amazon S3', category: 'Media and file storage' }, { name: 'AWS Cognito', category: 'Client authentication' },
+    { name: 'Elasticsearch', category: 'Video search' }, { name: 'Socket.IO', category: 'Live viewer updates' },
+    { name: 'Shopify', category: 'Commerce integration' }, { name: 'WordPress', category: 'Host-site integration' },
+    { name: 'Google Sheets & Drive', category: 'Analytics reporting' }, { name: 'LeadMastro CRM', category: 'Lead workflows' },
+    { name: 'PushAlert', category: 'Push notifications' }, { name: 'Microsoft Teams webhooks', category: 'Operational alerts' },
+  ] },
+  { project: 'WLCW', slug: 'wlcw', tools: [
+    { name: 'Stripe', category: 'Registration payments and webhooks' }, { name: 'Amazon S3', category: 'Event images and files' },
+    { name: 'Amazon SES / SMTP', category: 'Player email delivery' }, { name: 'FargoRate', category: 'Player ratings' },
+    { name: 'Socket.IO', category: 'Tournament updates' }, { name: 'AWS CloudFront', category: 'Frontend delivery' },
+  ] },
+  { project: 'Juan de Fuca', slug: 'juan-de-fuca', tools: [
+    { name: 'Google Sheets', category: 'Schedule and score data' }, { name: 'Mailchimp', category: 'Newsletter subscriptions' },
+    { name: 'YouTube Live', category: 'Livestream viewing' }, { name: 'Power BI', category: 'Embedded dashboard' },
+  ] },
+] as const;
+
+export const INTEGRATIONS = Array.from(
+  new Map(PROJECT_INTEGRATIONS.flatMap(project => project.tools).map(tool => [tool.name, tool])).values(),
+);
