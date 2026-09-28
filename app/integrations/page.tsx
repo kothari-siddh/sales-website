@@ -1,3 +1,3 @@
-import { CTA } from '@/components/portfolio/Layout';
-export const metadata = { title: 'Tools & Integrations — Developer Portfolio' };
-export default function IntegrationsPage() { return <div className="integrations-page"><CTA/></div>; }
+import { INTEGRATIONS } from '@/constants/portfolio';
+export const metadata = { title: 'Tools & Integrations — Siddh Kothari' };
+export default function IntegrationsPage() { return <><div className="page-heading"><p className="eyebrow">CONNECTED TO THE WORK</p><h1>Tools &amp; Integrations</h1><p>Third-party services I’ve worked with.</p></div><section className="tools-library" aria-label="Tools and integrations"><div className="integration-grid">{INTEGRATIONS.map(item => <article className="integration-card" key={item.name}><span className="integration-mark" aria-hidden="true">{item.monogram}</span><div><h2>{item.name}</h2><p>{item.category}</p></div></article>)}</div></section></>; }

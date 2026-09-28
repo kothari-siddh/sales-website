@@ -1,1 +1,2 @@
-export { default, metadata } from '../case-studies/page';
+import { redirect } from 'next/navigation';
+export default function LegacyServices() { redirect('/projects'); }
