@@ -29,7 +29,6 @@ export default function Home() {
       <div className="project-grid">{PROJECTS.slice(0, 3).map(project => <ProjectCard key={project.slug} project={project}/>)}</div>
       <div className="show-more-projects"><Link href="/projects" className="button">Show more projects <ArrowRight size={18}/></Link></div>
     </section>
-    <section className="personal-approach section"><div><p className="eyebrow">02 / MY PERSPECTIVE</p><h2>The system is only<br/>part of the story.</h2></div><div><p className="body-large">Good technical work starts with understanding the problem. I’m interested in the decisions behind a system, the people who use it, and how a team turns an idea into something useful.</p><Link href="/projects" className="text-link">Inside the case studies <ArrowUpRight size={18}/></Link></div></section>
     <CTA/>
   </>;
 }

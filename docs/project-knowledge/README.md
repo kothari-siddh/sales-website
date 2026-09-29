@@ -26,6 +26,8 @@ Project case-study CTAs route to `/integrations/[slug]`, where only that project
 
 The `/intelligence` page is the interview-focused skills profile. Its ratings and experience statements come directly from the user and are presented as self-assessments, not external certifications. Navigation places “My Intelligence” before “About me”.
 
+The former “My Perspective” section was removed from the homepage at the user's request; the homepage now moves directly from featured projects to the closing contact call to action.
+
 ## Verification and maintenance
 
 TypeScript checked with `npx tsc --noEmit --incremental false`. The local `/projects` request returned HTTP 200. Build/publication use the existing Sites workflow and static `dist/client` output. Read this index and verify source freshness before changing project claims. Keep factual product capabilities distinct from personal contributions.

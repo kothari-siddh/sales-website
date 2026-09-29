@@ -126,6 +126,8 @@ export const COPY = {
   metadata: { title: 'Siddh Kothari — Systems Engineer & Project Coordinator', description: 'Systems engineering, project coordination, and system consultancy by Siddh Kothari. Explore projects and case studies.' },
 };
 
+type IntegrationTool = { name: string; category: string };
+
 export const PROJECT_INTEGRATIONS = [
   { project: 'WBCA', slug: 'wbca', tools: [
     { name: 'Stripe', category: 'Payments and webhooks' }, { name: 'AWS CloudWatch Logs', category: 'Observability' },
@@ -156,8 +158,12 @@ export const PROJECT_INTEGRATIONS = [
     { name: 'Google Sheets', category: 'Schedule and score data' }, { name: 'Mailchimp', category: 'Newsletter subscriptions' },
     { name: 'YouTube Live', category: 'Livestream viewing' }, { name: 'Power BI', category: 'Embedded dashboard' },
   ] },
-] as const;
+] as const satisfies readonly { project: string; slug: string; tools: readonly IntegrationTool[] }[];
 
-export const INTEGRATIONS = Array.from(
-  new Map(PROJECT_INTEGRATIONS.flatMap(project => project.tools).map(tool => [tool.name, tool])).values(),
-);
+const integrationMap = new Map<string, IntegrationTool>();
+for (const project of PROJECT_INTEGRATIONS) {
+  for (const tool of project.tools as readonly IntegrationTool[]) {
+    integrationMap.set(tool.name, tool);
+  }
+}
+export const INTEGRATIONS: IntegrationTool[] = Array.from(integrationMap.values());
