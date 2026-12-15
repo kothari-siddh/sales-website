@@ -1,5 +1,5 @@
 'use client';
 import { ThemeProvider as Provider } from 'next-themes';
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  return <Provider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>{children}</Provider>;
+  return <Provider attribute="class" themes={['light', 'dark', 'warm']} defaultTheme="light" enableSystem disableTransitionOnChange>{children}</Provider>;
 }

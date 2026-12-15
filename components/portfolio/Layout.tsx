@@ -1,24 +1,57 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/portfolio/Link';
 import { usePathname } from 'next/navigation';
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import { useTheme } from 'next-themes';
-import { Menu, X, Sun, Moon, ArrowUpRight } from 'lucide-react';
+import { Menu, X, Palette, ArrowUpRight, Mail, FileDown, MapPin } from 'lucide-react';
 import { COPY, NAVIGATION, PROFILE } from '@/constants/portfolio';
+const subscribeToMount = () => () => {};
 export function Header() {
   const pathname = usePathname();
   const { resolvedTheme, setTheme } = useTheme();
+  const mounted = useSyncExternalStore(subscribeToMount, () => true, () => false);
   const [open, setOpen] = useState(false);
-  return <header className="site-header"><Link href="/" className="wordmark" onClick={() => setOpen(false)}><span className="brand-mark">{PROFILE.monogram}<span>.</span></span><span>{PROFILE.name}</span></Link><div className="header-controls"><button type="button" className="theme-toggle" aria-label="Toggle light and dark mode" onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}><Sun className="theme-sun" size={19}/><Moon className="theme-moon" size={19}/></button><button className="menu-toggle" aria-label={open ? COPY.accessibility.close : COPY.accessibility.open} aria-expanded={open} aria-controls="navigation" onClick={() => setOpen(!open)}>{open ? <X/> : <Menu/>}</button></div><nav id="navigation" aria-label={COPY.accessibility.navigation} className={open ? 'navigation open' : 'navigation'}>{NAVIGATION.map(item => <Link onClick={() => setOpen(false)} className={pathname === item.href || item.href !== '/' && pathname.startsWith(item.href) ? 'active' : ''} key={item.href} href={item.href}>{item.label}</Link>)}<Link onClick={() => setOpen(false)} href="/integrations">Tools &amp; Integrations</Link></nav></header>;
+  const close = () => setOpen(false);
+  return <header className="topbar">
+    <Link href="/" className="topbar-brand" onClick={close}><span className="brand-monogram" aria-hidden="true">SK<span>.</span></span><span><strong>{PROFILE.name}</strong><small>{PROFILE.currentPosition}</small></span></Link>
+    <nav id="navigation" aria-label={COPY.accessibility.navigation} className={open ? 'topbar-nav open' : 'topbar-nav'}>
+      {NAVIGATION.map(item => <Link onClick={close} className={(item.href === '/' ? pathname === '/' : pathname.startsWith(item.href)) ? 'active' : ''} aria-current={(item.href === '/' ? pathname === '/' : pathname.startsWith(item.href)) ? 'page' : undefined} key={item.href} href={item.href}>{item.label}</Link>)}
+      <a href={PROFILE.resume} target="_blank" rel="noopener noreferrer" className="topbar-resume" onClick={close}><FileDown size={16} aria-hidden="true"/>Resume</a>
+      <Link href="/contact" className="button topbar-contact" onClick={close}>Contact me</Link>
+    </nav>
+    <div className="topbar-controls"><label className="theme-picker"><Palette size={16} aria-hidden="true"/><select aria-label="Color theme" value={mounted ? resolvedTheme : 'light'} onChange={event => setTheme(event.target.value)}><option value="light">Light</option><option value="dark">Dark</option><option value="warm">Warm</option></select></label><button type="button" className="menu-toggle" aria-label={open ? COPY.accessibility.close : COPY.accessibility.open} aria-expanded={open} aria-controls="navigation" onClick={() => setOpen(!open)}>{open ? <X size={20}/> : <Menu size={20}/>}</button></div>
+  </header>;
+}
+export function ContactList() {
+  return <ul className="contact-list">
+    <li><Mail size={16} aria-hidden="true"/><a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a></li>
+    <li><ArrowUpRight size={16} aria-hidden="true"/><a href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+    <li><ArrowUpRight size={16} aria-hidden="true"/><a href={PROFILE.github} target="_blank" rel="noopener noreferrer">GitHub</a></li>
+    <li><MapPin size={16} aria-hidden="true"/><span>{PROFILE.location}, India</span></li>
+  </ul>;
+}
+export function ContactBand() {
+  return <section className="contact-band" aria-labelledby="contact-band-title">
+    <div>
+      <h2 id="contact-band-title" className="eyebrow">Let’s build something useful.</h2>
+      <p>Email me directly. I’m also on LinkedIn.</p>
+      <a className="contact-band-email" href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a>
+    </div>
+    <div className="contact-band-actions">
+      <a className="button" href={`mailto:${PROFILE.email}`}><Mail size={18} aria-hidden="true"/>Email me</a>
+      <a className="button button-outline" href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <ArrowUpRight size={18} aria-hidden="true"/></a>
+      <a className="button button-outline" href={PROFILE.resume} target="_blank" rel="noopener noreferrer"><FileDown size={18} aria-hidden="true"/>Download resume</a>
+    </div>
+  </section>;
 }
 export function Footer() {
-  return <footer className="footer profile-footer">
-    <div className="footer-grid">
-      <div className="footer-identity"><Link href="/" className="footer-name">{PROFILE.name}</Link><p>{PROFILE.role}</p><p className="footer-origin">From {PROFILE.location}</p></div>
-      <div className="footer-contact"><h2>Email</h2><a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a><a href={`mailto:${PROFILE.alternateEmail}`}>{PROFILE.alternateEmail}</a></div>
-      <div className="footer-social"><h2>Find me online</h2><a href={PROFILE.github} target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight size={14}/></a><a href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <ArrowUpRight size={14}/></a></div>
+  return <footer className="site-footer">
+    <div className="site-footer-grid">
+      <div><Link href="/" className="site-footer-name">{PROFILE.name}</Link><p>{PROFILE.currentPosition}</p><p>{PROFILE.location}, India</p></div>
+      <div><h2>Contact</h2><a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a><a href={`mailto:${PROFILE.alternateEmail}`}>{PROFILE.alternateEmail}</a></div>
+      <div><h2>Profiles</h2><a href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <ArrowUpRight size={14}/></a><a href={PROFILE.github} target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight size={14}/></a><a href={PROFILE.resume} target="_blank" rel="noopener noreferrer">Resume (PDF) <ArrowUpRight size={14}/></a></div>
     </div>
-    <div className="footer-bottom"><span>© {new Date().getFullYear()} {PROFILE.name}</span><Link href="/integrations">Tools &amp; Integrations</Link><a href="#top">{COPY.footer.back} ↑</a></div>
+    <div className="site-footer-bottom"><span>© {new Date().getFullYear()} {PROFILE.name}</span><a href="#top">{COPY.footer.back} ↑</a></div>
   </footer>;
 }
 export function CTA({ projectTitle, projectSlug }: { projectTitle?: string; projectSlug?: string }) {

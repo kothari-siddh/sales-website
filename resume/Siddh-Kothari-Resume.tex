@@ -1,0 +1,113 @@
+% Siddh Kothari — Resume. Paste into Overleaf and compile with pdfLaTeX.
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{multicol}
+\usepackage{tabularx}
+\definecolor{linkblue}{HTML}{1A4FB4}
+\usepackage[colorlinks=true,urlcolor=linkblue,linkcolor=linkblue]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\normalsize\bfseries}{}{0pt}{\MakeUppercase}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\setlist[itemize]{leftmargin=14pt, topsep=1pt, itemsep=0pt, parsep=1pt}
+
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\\}
+\newcommand{\project}[3]{\textbf{#1} \textit{\small · #2}\hfill{\small #3}\vspace{-2pt}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries SIDDH KOTHARI}\\[3pt]
+  \small Systems Engineer \& Project Coordinator | System Consultancy | Full Stack AI Developer | Backend Engineer\\[3pt]
+  Rajkot, Gujarat, India \;|\;
+  \href{tel:+919426569523}{+91 94265 69523} \;|\;
+  \href{mailto:siddhkothari99@gmail.com}{siddhkothari99@gmail.com} \;|\;
+  \href{https://www.linkedin.com/in/siddh-kothari-3b226222a/}{LinkedIn} \;|\;
+  \href{https://github.com/kothari-siddh}{GitHub} \;|\;
+  \href{https://www.hackerrank.com/profile/siddhkothari99}{HackerRank} \;|\;
+  \href{https://leetcode.com/Sid_90/}{LeetCode}
+\end{center}
+
+\section{Summary}
+Systems engineer and backend-focused full stack developer with 2+ years building production web systems at Kevit.io. Strongest in backend architecture and database design with NestJS, Node.js, MySQL and MongoDB. Works directly with clients from requirements to launch, and stays on as manager and technical consultant after delivery.
+
+\section{Experience}
+\entry{\href{https://kevit.io/}{Kevit.io}}{2023 -- Present · Rajkot, India}
+\textit{Full Stack Developer $\rightarrow$ Project Manager \& Technical Consultant}
+\begin{itemize}
+  \item Built and maintained production systems for 6 client projects covering membership, event registration, live streaming, tournaments and e-commerce.
+  \item Designed REST APIs and data models in NestJS and Express with MySQL (TypeORM) and MongoDB (Mongoose); integrated Stripe, AWS (S3, SES, CloudWatch, Cognito), Shopify, YouTube Data API and Socket.IO.
+  \item Grew from backend developer to full-stack developer to project manager, owning requirement gathering and delivery directly with clients.
+  \item Continue as technical consultant for WesternBCA and DRVN101 after launch, advising on feature priorities, roadmap and architecture.
+\end{itemize}
+\vspace{3pt}
+\entry{\href{https://drive.google.com/drive/folders/1WA15Zz6D8Dok3x0btLIytgd4N0rOmk0T?usp=drive_link}{Sync Internship}}{Aug 2023 -- Oct 2023 · India}
+\textit{Project-Based Internship}
+\begin{itemize}
+  \item Delivered all assigned full-stack and API projects in 2 months, ahead of the 3-month schedule.
+\end{itemize}
+
+\section{Projects}
+\project{WesternBCA Members Portal}{Spring Boot, MySQL, React, Redux, Stripe}{\href{https://westernbca.org/}{Live}}
+\begin{itemize}
+  \item Built the members portal end to end for a pool association: player eligibility, roster rules, division capacity, Stripe checkout and elections. Progressed from backend developer to manager; now the client's technical consultant.
+\end{itemize}
+\project{Zavo -- Shopify Middleware}{NestJS, Shopify API, MongoDB, Webhooks}{\href{https://www.linkedin.com/company/thezavo/people/}{Company}}
+\begin{itemize}
+  \item Built middleware connecting Shopify stores to Zavo's platform for real-time inventory sync and order management, with sync logic, error handling and conflict resolution.
+\end{itemize}
+\project{DRVN101 Admin Panel}{NestJS, MySQL, React, Material UI}{\href{https://staff.drvn101.com/home}{Live}}
+\begin{itemize}
+  \item Delivered the employee operations panel for a Washington, DC driving school, frontend and backend: customer tracking, instructor schedules, verification, petty cash and financial reconciliation; consultant after delivery.
+\end{itemize}
+\project{StreamHub}{Express, NestJS, MongoDB, Elasticsearch, React, AWS Cognito}{}
+\begin{itemize}
+  \item Built backend services for a live-stream discovery platform with embeddable viewer pages, video search, YouTube Data API and WebSub, and Shopify and WordPress integrations; later managed the project.
+\end{itemize}
+\project{WLCW Tournament Platform}{NestJS, MongoDB, React, Redux Toolkit, Stripe}{}
+\begin{itemize}
+  \item Developed player registration, Stripe payment links, bracket formation, match results and score sheets; later managed delivery.
+\end{itemize}
+\project{Internal Lead Automation System}{Node.js, MS Teams, ClickUp, ClientJoy}{}
+\begin{itemize}
+  \item Captures form submissions and automatically creates MS Teams threads, ClickUp tasks and CRM entries, removing manual lead tracking.
+\end{itemize}
+\project{Juan de Fuca Event Website}{React, Vite, Google Sheets}{}
+\begin{itemize}
+  \item Built the website for a cross-border pool tournament (Victoria and Port Angeles) with themed event pages and live scores from Google Sheets.
+\end{itemize}
+
+\section{Technical Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+  \textbf{Languages} & JavaScript, TypeScript, Java, Python \\
+  \textbf{Backend} & Node.js, NestJS, Express, Spring Boot, REST APIs, Socket.IO \\
+  \textbf{Databases} & MySQL, MongoDB, TypeORM, Mongoose, Elasticsearch \\
+  \textbf{Frontend} & React, Redux Toolkit, Material UI, Vite \\
+  \textbf{Cloud \& integrations} & AWS (S3, SES, CloudWatch, Cognito, CloudFront), Stripe, Shopify, ClickUp, MS Teams webhooks, YouTube Data API, Power BI \\
+  \textbf{AI \& productivity} & Prompt engineering, Claude, Gemini, MCP agents, AI-assisted development \\
+  \textbf{Professional} & Requirement analysis, client consulting, project management, system planning, DSA, OOP, system design \\
+\end{tabularx}
+
+\section{Certifications}
+\begin{multicols}{2}
+\begin{itemize}
+  \item \href{https://udemy-certificate.s3.amazonaws.com/image/UC-5561ce5d-c2f3-4081-9c73-898b9f318230.jpg?v=1704041420000}{Full Stack Web Development -- Udemy}
+  \item \href{https://www.hackerrank.com/certificates/0b66740829c9}{Java -- HackerRank (5 Stars)}
+  \item \href{https://www.hackerrank.com/certificates/6901c50fe328}{Java -- Problem Solving}
+  \item \href{https://drive.google.com/drive/folders/1e0w_AQDgyo6UBquajFBqclGegEtaikji?usp=drive_link}{College Technical Events and Research}
+  \item \href{https://drive.google.com/drive/folders/1wqQMkYoW98FpX3bJP45MADL1RIYAmcvc?usp=drive_link}{Eklavya Hackathon}
+  \item \href{https://drive.google.com/drive/folders/1y0u20YzyNfZzBh6Gw2STUAfihQcR5Mdj}{Kevit Certification}
+\end{itemize}
+\end{multicols}
+
+\section{Education}
+\entry{\href{https://drive.google.com/file/d/1Hp2kpjRmBImASUdHob82PIT9OsmhPtEY/view}{B.E., VVP Engineering College, Rajkot}}{Oct 2021 -- Jun 2025 · CGPA 8.9}
+
+\end{document}

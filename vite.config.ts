@@ -54,6 +54,7 @@ export default defineConfig(async () => {
     server: {
       ...(managedLinux ? { host: "0.0.0.0", allowedHosts: ["terminal.local"] } : {}),
       ...(isCodexSeatbeltSandbox ? { watch: { useFsEvents: false, usePolling: true } } : {}),
+      host: true
     },
     plugins: [
       vinext(),

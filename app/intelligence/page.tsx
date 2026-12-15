@@ -1,5 +1,5 @@
 import { BrainCircuit, BriefcaseBusiness, Code2, Database, Network, Settings2, Sparkles } from 'lucide-react';
-import { CTA } from '@/components/portfolio/Layout';
+import { CTA, ContactBand } from '@/components/portfolio/Layout';
 
 export const metadata = {
   title: 'My Intelligence — Skills & Expertise | Siddh Kothari',
@@ -79,5 +79,6 @@ export default function IntelligencePage() {
     </section>
 
     <CTA/>
+    <ContactBand/>
   </>;
 }

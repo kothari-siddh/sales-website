@@ -31,3 +31,23 @@ The former “My Perspective” section was removed from the homepage at the use
 ## Verification and maintenance
 
 TypeScript checked with `npx tsc --noEmit --incremental false`. The local `/projects` request returned HTTP 200. Build/publication use the existing Sites workflow and static `dist/client` output. Read this index and verify source freshness before changing project claims. Keep factual product capabilities distinct from personal contributions.
+
+## Recruiter-first layout and resume — 2026-11-02
+
+User-supplied facts (authoritative): Full Stack Developer at Kevit.io for 2+ years; B.E. in Engineering, VVP Engineering College, Rajkot, 2025, CGPA 8.9; consultant after launch for WesternBCA and DRVN101 (a Washington, DC driving school); built a Shopify middleware for Zavo that syncs inventory and store data in real time (more Zavo details to follow); built an internal lead automation tool linking MS Teams, ClickUp and ClientJoy; hobbies are podcasts, movies and travel.
+
+Source-verified corrections: Juan de Fuca's livestream links to StreamHub (poolstreamhub.com), not YouTube Live; WLCW uses AWS CloudWatch Logs (winston-cloudwatch); the WBCA contribution text now starts at Backend Developer, matching the journey. `INTEGRATIONS` keeps the first category seen for a shared tool.
+
+Layout: sticky header with Resume and Contact me on every page; a `ContactBand` closes every content page; the homepage leads with photo, contact links and three highlights. The photo lives in `public/images/` (portrait and avatar crops). The one-page resume source is `resume/resume.html` (exported to `public/Siddh-Kothari-Resume.pdf` with headless Chrome) and `resume/Siddh-Kothari-Resume.tex` for Overleaf; keep both in step.
+
+## Original resume links restored — 2026-11-02
+
+Source: the user's Overleaf export `~/Downloads/Resume_v2.pdf`. Added phone, HackerRank, LeetCode, live links (westernbca.org, staff.drvn101.com, Zavo on LinkedIn), Sync Internship (Aug–Oct 2023), Kevit.io from 2023, certificates and achievements with their Drive/HackerRank/Udemy links, and Zavo's stack (NestJS, Shopify API, MongoDB, webhooks). `github.com/S-I-D-D-H` from that resume returned 404 on 2026-11-02, so `github.com/kothari-siddh` is used everywhere. The B.E. degree Drive file returned 401 (not public).
+
+Project images and live links (2026-11-02): screenshots live in `public/images/projects/` and are set via each project's `image` field (empty → placeholder). User-supplied live links: StreamHub → https://wolfpackservices.ca/pages/livestream (StreamHub viewer embedded on Wolfpack Services); Juan de Fuca → https://juandefucacup.com/cup. WBCA's screenshot is the Members Portal sign-in (https://members.westernbca.org/login; homepage shot kept as wbca-site.jpg); DRVN's comes from its live site (DRVN shows the public sign-in screen only).
+
+## User-authored profile update — 2026-12-04
+The user supplied the full biography: Full Stack AI Developer and Technical Consultant at Kevit.io, 2+ years, AI POCs through market-ready applications, backend/database design, MySQL/MongoDB with TypeORM/Mongoose, NestJS and Spring Boot, React, and post-launch consulting. This is authoritative personal experience, not a new claim about a specific project's stack. Homepage and About use the same biography. Portrait remains reserved without an image.
+
+## User corrections — 2026-12-15
+The user specified Spring Boot for the WBCA portfolio stack and asked to remove Node.js/NestJS references from that project display. The WBCA case study, card, and resume sources now use Spring Boot. The user also removed the WBCA live-site link, added Docker to WBCA tools, renamed the YouTube integration to YouTube APIs, and requested SMTP email under every listed project. These are user-provided portfolio claims; the attached WBCA API snapshot still documents a NestJS service and should not be treated as proof of the current Spring Boot stack.
